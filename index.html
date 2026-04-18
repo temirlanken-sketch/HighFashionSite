@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AVANT — Fashion Archive</title>
+  <meta name="description" content="A deep archive of Vetements, Balenciaga, and Rick Owens — three houses that redefined the language of fashion." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:ital,wght@0,300;0,400;0,500;1,300&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <svg class="grain-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <filter id="gf">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#gf)"/>
+  </svg>
+
+  <div class="cursor-dot"  id="cursorDot"  aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#hero" class="nav-logo">AVANT.</a>
+
+    <button class="nav-burger" id="navBurger"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="navOverlay">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="nav-overlay" id="navOverlay" role="dialog" aria-modal="true" aria-label="Site navigation">
+      <ul class="nav-menu" role="list">
+        <li><a href="#brands"   class="nav-link" data-num="01">Houses</a></li>
+        <li><a href="#timeline" class="nav-link" data-num="02">Timeline</a></li>
+        <li><a href="#archive"  class="nav-link" data-num="03">Archive</a></li>
+        <li><a href="#about"    class="nav-link" data-num="04">Manifesto</a></li>
+      </ul>
+      <p class="nav-sub" aria-hidden="true">
+        Fashion as language.<br>Destruction as creation.
+      </p>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="hero-ghost" aria-hidden="true">AVANT</div>
+
+      <div class="hero-content">
+        <p class="hero-label reveal">— FASHION ARCHIVE · SS/FW 1917–2025 —</p>
+        <h1 class="hero-title">
+          <span class="hl reveal"           data-delay="0">THE</span>
+          <span class="hl hl-stroke reveal" data-delay="1">UGLY</span>
+          <span class="hl reveal"           data-delay="2">BEAUTIFUL</span>
+        </h1>
+        <p class="hero-desc reveal" data-delay="3">
+          Vetements. Balenciaga. Rick Owens.<br>
+          Three houses that redefined the language of fashion.
+        </p>
+        <a href="#brands" class="hero-cta reveal" data-delay="4">
+          <span>Explore Archive</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll-line"></span>
+        <span class="hero-scroll-text">SCROLL</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-inner" id="tickerInner">
+        <span>VETEMENTS</span><span class="td">✦</span>
+        <span>BALENCIAGA</span><span class="td">✦</span>
+        <span>RICK OWENS</span><span class="td">✦</span>
+        <span>DRKSHDW</span><span class="td">✦</span>
+        <span>DEMNA GVASALIA</span><span class="td">✦</span>
+        <span>CRISTÓBAL</span><span class="td">✦</span>
+        <span>SS25</span><span class="td">✦</span>
+        <span>VETEMENTS</span><span class="td">✦</span>
+        <span>BALENCIAGA</span><span class="td">✦</span>
+        <span>RICK OWENS</span><span class="td">✦</span>
+        <span>DRKSHDW</span><span class="td">✦</span>
+        <span>DEMNA GVASALIA</span><span class="td">✦</span>
+        <span>CRISTÓBAL</span><span class="td">✦</span>
+        <span>SS25</span><span class="td">✦</span>
+      </div>
+    </div>
+
+    <section class="brands" id="brands">
+      <header class="section-header reveal">
+        <span class="sec-num" aria-hidden="true">01</span>
+        <h2 class="sec-title">THE HOUSES</h2>
+      </header>
+
+      <div class="brands-grid">
+        <article class="brand-card reveal" data-brand="vetements">
+          <div class="brand-visual bv-vtm" aria-hidden="true">
+            <span class="bv-letters">VTM</span>
+            <div class="bv-fade"></div>
+          </div>
+          <div class="brand-glass">
+            <h3 class="b-name">VETEMENTS</h3>
+            <p class="b-desc">Анти-фешн манифест и деконструкция повседневности.</p>
+            <div class="product-gallery">
+              <img src="images/1.png" alt="Vetements 1" class="product-img">
+              <img src="images/2.png" alt="Vetements 2" class="product-img">
+            </div>
+            <div class="b-tags"><span>Deconstructivism</span><span>Streetwear</span></div>
+          </div>
+        </article>
+
+        <article class="brand-card reveal" data-brand="balenciaga">
+          <div class="brand-visual bv-bal" aria-hidden="true">
+            <span class="bv-letters">BAL</span>
+            <div class="bv-fade"></div>
+          </div>
+          <div class="brand-glass">
+            <h3 class="b-name">BALENCIAGA</h3>
+            <p class="b-desc">Архитектурные формы и массивные силуэты.</p>
+            <div class="product-gallery">
+              <img src="images/b1.png" alt="Balenciaga 1" class="product-img">
+              </div>
+            <div class="b-tags"><span>Sculptural</span><span>Brutalism</span></div>
+          </div>
+        </article>
+
+        <article class="brand-card reveal" data-brand="rick">
+          <div class="brand-visual bv-rick" aria-hidden="true">
+            <span class="bv-letters">RO</span>
+            <div class="bv-fade"></div>
+          </div>
+          <div class="brand-glass">
+            <h3 class="b-name">RICK OWENS</h3>
+            <p class="b-desc">Минималистичная готика и темная эстетика.</p>
+            <div class="product-gallery">
+              <img src="images/rick1.png" alt="Rick Owens 1" class="product-img">
+              </div>
+            <div class="b-tags"><span>Gothic</span><span>Minimalism</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+        <article class="brand-card reveal" data-brand="rick">
+          <div class="brand-visual bv-rick" aria-hidden="true">
+            <span class="bv-letters">RO</span>
+            <div class="bv-fade"></div>
+          </div>
+          <div class="brand-glass">
+            <div class="brand-meta">
+              <span class="b-est">EST. 1994</span>
+              <span class="b-dot">·</span>
+              <span class="b-origin">LOS ANGELES</span>
+            </div>
+            <h3 class="b-name">RICK OWENS</h3>
+            <p class="b-tagline">"Glamour is about feeling good in your skin."</p>
+            <p class="b-desc">
+              Rick Owens built a universe of sublime darkness — asymmetric drapes,
+              raw-edge seams, pre-apocalyptic beauty. His Venice palazzo and Paris
+              gallery are as integral to the brand as the clothes themselves.
+              <br><br>
+              Known as the "Lord of Darkness," Owens merges Gothic aesthetics with brutalist architecture and a touch of glamour. His collections often feature a limited color palette (black, grey, dust), complex leatherwork, bias-cut jersey, and avant-garde sneakers like the 'Geobasket'. His runway shows are legendary, incorporating elements like industrial rock music, wind machines, and sometimes extreme performance art.
+            </p>
+            <div class="product-gallery">
+                <img src="images/rick3.jpg" alt="Rick Owens leather jacket" class="product-img">
+             
+            </div>
+            <div class="b-tags">
+              <span>Gothic</span>
+              <span>Sculptural</span>
+              <span>Brutalism</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="tl-section" id="timeline">
+
+      <header class="section-header reveal">
+        <span class="sec-num" aria-hidden="true">02</span>
+        <h2 class="sec-title">CHRONOLOGY</h2>
+      </header>
+
+      <p class="tl-hint" aria-hidden="true">← Drag or swipe to explore →</p>
+
+      <div class="tl-track" id="tlTrack" role="list" aria-label="Fashion history timeline">
+        <div class="tl-rail" aria-hidden="true"></div>
+
+        <div class="tl-item" role="listitem">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <time class="tl-year" datetime="1917">1917</time>
+          <div class="tl-body"><h4>Cristóbal Opens</h4><p>First atelier in San Sebastián. The Picasso of fashion is born.</p></div>
+        </div>
+
+        <div class="tl-item" role="listitem">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <time class="tl-year" datetime="1968">1968</time>
+          <div class="tl-body"><h4>The Great Silence</h4><p>Cristóbal closes the house. "The spectacle is over."</p></div>
+        </div>
+
+        <div class="tl-item" role="listitem">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <time class="tl-year" datetime="1994">1994</time>
+          <div class="tl-body"><h4>Rick Rises</h4><p>Rick Owens launches in LA. Gothic minimalism meets Californian darkness.</p></div>
+        </div>
+
+        <div class="tl-item" role="listitem">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <time class="tl-year" datetime="1997">1997</time>
+          <div class="tl-body"><h4>Ghesquière Era</h4><p>Nicolas Ghesquière appointed at Balenciaga. The house reawakens.</p></div>
+        </div>
+
+        <div class="tl-item" role="listitem">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <time class="tl-year" datetime="2001">2001</time>
+          <div class="tl-body"><h4>Rick Goes Paris</h4><p>Owens takes his label to Paris. The establishment is disturbed. Deliberately.</p></div>
+        </div>
+
+        <div class="tl-item" role="listitem">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <time class="tl-year" datetime="2014">2014</time>
+          <div class="tl-body"><h4>Vetements Founded</h4><p>A Georgian collective in Paris. Anti-fashion begins in earnest.</p></div>
+        </div>
+
+        <div class="tl-item" role="listitem">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <time class="tl-year" datetime="2015">2015</time>
+          <div class="tl-body"><h4>Demna at Balenciaga</h4><p>Gvasalia appointed Creative Director. Two universes collide.</p></div>
+        </div>
+
+        <div class="tl-item" role="listitem">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <time class="tl-year" datetime="2016">2016</time>
+          <div class="tl-body"><h4>The DHL Moment</h4><p>Vetements DHL shirt, €245, sells out. The internet implodes.</p></div>
+        </div>
+
+        <div class="tl-item" role="listitem">
+          <div class="tl-dot" aria-hidden="true"></div>
+          <time class="tl-year" datetime="2022">2022</time>
+          <div class="tl-body"><h4>The Reckoning</h4><p>Balenciaga's ad crisis. Fashion examines its relationship with provocation.</p></div>
+        </div>
+
+        <div class="tl-item tl-item--now" role="listitem">
+          <div class="tl-dot tl-dot--now" aria-hidden="true"></div>
+          <time class="tl-year tl-year--now" datetime="2025">2025</time>
+          <div class="tl-body"><h4>Now</h4><p>All three houses continue to challenge, disturb, and redefine. The story is unfinished.</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="archive" id="archive">
+
+      <header class="section-header reveal">
+        <span class="sec-num" aria-hidden="true">03</span>
+        <h2 class="sec-title">ARCHIVE COLLECTIONS</h2>
+      </header>
+
+      <div class="archive-grid">
+
+        <article class="ac-card ac-wide reveal">
+          <div class="ac-bg av1" aria-hidden="true"></div>
+          <div class="ac-info">
+            <span class="ac-brand">VETEMENTS</span>
+            <h3 class="ac-title">SS16 — The Collective Show</h3>
+            <p>Shown at a Parisian discount clothing store. Fashion's comfort zone: violated.</p>
+          </div>
+        </article>
+
+        <article class="ac-card reveal">
+          <div class="ac-bg av2" aria-hidden="true"></div>
+          <div class="ac-info">
+            <span class="ac-brand">BALENCIAGA</span>
+            <h3 class="ac-title">FW17 — Extreme Silhouette</h3>
+            <p>Puffer coats at impossible volumes. The Triple S debuts.</p>
+          </div>
+        </article>
+
+        <article class="ac-card reveal">
+          <div class="ac-bg av3" aria-hidden="true"></div>
+          <div class="ac-info">
+            <span class="ac-brand">RICK OWENS</span>
+            <h3 class="ac-title">FW14 — Vicious</h3>
+            <p>HBCU step dancers. Fashion's whiteness confronted head-on.</p>
+          </div>
+        </article>
+
+        <article class="ac-card ac-tall reveal">
+          <div class="ac-bg av4" aria-hidden="true"></div>
+          <div class="ac-info">
+            <span class="ac-brand">BALENCIAGA</span>
+            <h3 class="ac-title">SS22 — Afterworld</h3>
+            <p>A video game runway. Fictional post-apocalyptic world. Demna's universe fully realized.</p>
+          </div>
+        </article>
+
+        <article class="ac-card reveal">
+          <div class="ac-bg av5" aria-hidden="true"></div>
+          <div class="ac-info">
+            <span class="ac-brand">VETEMENTS</span>
+            <h3 class="ac-title">FW16 — DHL</h3>
+            <p>A logistics logo becomes luxury desire. Provocation perfected.</p>
+          </div>
+        </article>
+
+        <article class="ac-card reveal">
+          <div class="ac-bg av6" aria-hidden="true"></div>
+          <div class="ac-info">
+            <span class="ac-brand">RICK OWENS</span>
+            <h3 class="ac-title">SS22 — Phlegethon</h3>
+            <p>Named after the underworld river of fire. Water, stone, architecture, skin.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="manifesto-inner">
+        <blockquote>
+          <p class="mq-text reveal">
+            "Fashion is not about utility.<br>An extra effort is what people remember."
+          </p>
+          <cite class="mq-cite reveal">— Giorgio Armani</cite>
+        </blockquote>
+        <div class="mq-rule reveal" aria-hidden="true"></div>
+        <p class="mq-body reveal">
+          These three houses share one philosophy: clothing as vessel for ideas.
+          Not decoration. Not status. But a living manifesto worn against the skin.
+          They disturb because they must. They challenge because fashion died the moment
+          it became comfortable.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="terminal" id="terminal">
+
+      <div class="t-line t-dim">
+        <span class="t-prompt">root@avant:~$</span>
+        <span class="t-cmd"> init fashion.archive --mode deep --year 2025</span>
+      </div>
+      <div class="t-line">
+        <span class="t-ok">✓</span>&nbsp;Loading brand index…&nbsp;
+        <span class="t-val">[ VETEMENTS · BALENCIAGA · RICK OWENS ]</span>
+      </div>
+      <div class="t-line">
+        <span class="t-ok">✓</span>&nbsp;Collections archived:&nbsp;
+        <span class="t-val">6 shows / 3 houses / 1 vision</span>
+      </div>
+      <div class="t-line">
+        <span class="t-ok">✓</span>&nbsp;Timeline span:&nbsp;
+        <span class="t-val">108 years · 1917–2025</span>
+      </div>
+      <div class="t-line">
+        <span class="t-ok">✓</span>&nbsp;Memory allocated:&nbsp;
+        <span class="t-val">∞</span>
+      </div>
+      <div class="t-line t-dim">
+        <span class="t-prompt">root@avant:~$</span>
+        <span class="t-cmd"> status --verbose</span>
+      </div>
+      <div class="t-line">
+        SYSTEM:&nbsp;<span class="t-val">ONLINE</span>&nbsp;·&nbsp;BUILD:&nbsp;<span class="t-val">2025.01</span>&nbsp;·&nbsp;STATUS:&nbsp;<span class="t-blink">ACTIVE_</span>
+      </div>
+
+      <div class="t-rule"></div>
+
+      <div class="t-bottom">
+        <span>© 2025 AVANT ARCHIVE. ALL RIGHTS RESERVED.</span>
+        <span>MADE WITH OBSESSION.</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
